@@ -14,7 +14,7 @@
 
 I'm a B.Sc. AI & ML student at **Thakur College of Science and Commerce** exploring **Generative AI**, large language models, NLP, and modern **AI-assisted development workflows**. I build projects with **LangChain** and leverage **Claude Code**, AI agents, and structured prompt engineering to design, ship, and iterate faster.
 
-- 🔭 **Final-Year Project:** **FluentAI** — an AI-powered communication & public speaking coaching platform featuring speech transcription, NLP metrics, AI feedback, counterarguments, and progress analytics
+- 🔭 **Final-Year Project:** [**FluentAI**](https://fluentai-ougt.onrender.com/#dashboard) ([Live Demo](https://fluentai-ougt.onrender.com/#dashboard)) — an AI-powered communication & public speaking coaching platform featuring speech transcription, NLP metrics, AI feedback, counterarguments, and progress analytics
 - 🌱 **Currently Learning:** LangChain (models, embeddings, prompt engineering), multi-provider LLM integrations, and agentic AI coding workflows
 - 🛠️ **Core Focus:** Python, Generative AI, Prompt Engineering, Claude Code & AI-Assisted Coding (Agents & Prompts)
 
@@ -55,7 +55,7 @@ I'm a B.Sc. AI & ML student at **Thakur College of Science and Commerce** explor
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| **FluentAI** *(Final-Year Project)* | AI-powered public speaking & debate coaching platform featuring browser audio recording, Whisper transcription, NLP speech metrics (WPM, filler words, sentiment), AI feedback & counterarguments, and trend analytics. | Python, FastAPI, MongoDB, Whisper, Hugging Face, Chart.js |
+| [**FluentAI**](https://fluentai-ougt.onrender.com/#dashboard) *(Final-Year Project · [Live Demo](https://fluentai-ougt.onrender.com/#dashboard))* | AI-powered public speaking & debate coaching platform featuring browser audio recording, Whisper transcription, NLP speech metrics (WPM, filler words, sentiment), AI feedback & counterarguments, and trend analytics. | Python, FastAPI, MongoDB, Whisper, Hugging Face, Chart.js |
 | [**Langchain_models_practice**](https://github.com/HasanQureshi25/Langchain_models_practice) | Hands-on examples integrating OpenAI, Anthropic, Google Gemini, and Hugging Face chat models, LLMs, and text embeddings (including document similarity). | Python, LangChain, OpenAI, Anthropic, Gemini, Hugging Face |
 | [**Langchain_prompts**](https://github.com/HasanQureshi25/Langchain_prompts) | Practical prompt engineering examples using `PromptTemplate`, `ChatPromptTemplate`, `MessagesPlaceholder`, CLI chatbots, and a Streamlit research-paper summarizer. | Python, LangChain, Streamlit, OpenAI |
 
