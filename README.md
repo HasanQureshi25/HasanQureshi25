@@ -1,0 +1,75 @@
+<div align="center">
+
+# Hi, I'm Hasan Qureshi 👋
+
+**B.Sc. AI & ML Student · Building LLM Applications & Python Backends**
+
+[![GitHub](https://img.shields.io/badge/GitHub-HasanQureshi25-181717?style=flat-square&logo=github)](https://github.com/HasanQureshi25)
+
+</div>
+
+---
+
+### About Me
+
+I'm a B.Sc. AI & ML student at **Thakur College of Science and Commerce** exploring generative AI, large language models, NLP, and backend engineering. Right now I'm focused on building practical LLM workflows with **LangChain** and full-stack AI applications with **FastAPI**.
+
+- 🔭 **Final-Year Project:** **FluentAI** — an AI-powered communication & public speaking coaching platform built with FastAPI, MongoDB, OpenAI Whisper, Hugging Face Transformers, and Chart.js
+- 🌱 **Currently Learning:** LangChain (models, embeddings, prompt engineering), multi-provider LLM integrations, and modern backend architecture
+- 🛠️ **Core Focus:** Python, Generative AI, NLP, REST APIs
+
+---
+
+### Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**AI / LLM & Data**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+**Backend, Web & Tools**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### Featured Projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| **FluentAI** *(Final-Year Project)* | AI-powered public speaking & debate coaching platform featuring browser audio recording, Whisper transcription, NLP speech metrics (WPM, filler words, sentiment), AI feedback & counterarguments, and trend analytics. | Python, FastAPI, MongoDB, Whisper, Hugging Face, Chart.js |
+| [**Langchain_models_practice**](https://github.com/HasanQureshi25/Langchain_models_practice) | Hands-on examples integrating OpenAI, Anthropic, Google Gemini, and Hugging Face chat models, LLMs, and text embeddings (including document similarity). | Python, LangChain, OpenAI, Anthropic, Gemini, Hugging Face |
+| [**Langchain_prompts**](https://github.com/HasanQureshi25/Langchain_prompts) | Practical prompt engineering examples using `PromptTemplate`, `ChatPromptTemplate`, `MessagesPlaceholder`, CLI chatbots, and a Streamlit research-paper summarizer. | Python, LangChain, Streamlit, OpenAI |
+
+---
+
+### Early & Learning Projects
+
+- [**chat-bot**](https://github.com/HasanQureshi25/chat-bot) — Simple CLI English chatbot powered by ChatterBot.
+- [**aqi-demo**](https://github.com/HasanQureshi25/aqi-demo) — Python CLI script that fetches and categorizes live city Air Quality Index (AQI) data via the WAQI API.
+- [**quiz-game**](https://github.com/HasanQureshi25/quiz-game) — Interactive command-line quiz game with randomized questions and JSON score logging.
+- [**first-extension**](https://github.com/HasanQureshi25/first-extension) — Starter Manifest V3 Chrome extension popup.
+
+---
+
+<div align="center">
+
+*Thanks for stopping by!*
+
+</div>
