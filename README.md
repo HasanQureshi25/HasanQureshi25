@@ -44,6 +44,7 @@ I'm a B.Sc. AI & ML student at **Thakur College of Science and Commerce** explor
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Open-Source LLMs](https://img.shields.io/badge/Open--Source%20LLMs-334155?style=flat-square)
 ![REST APIs](https://img.shields.io/badge/API%20Integration-2563EB?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
