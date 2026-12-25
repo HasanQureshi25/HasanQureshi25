@@ -2,7 +2,7 @@
 
 # Hi, I'm Hasan Qureshi 👋
 
-**B.Sc. AI & ML Student · Generative AI, Prompt Engineering & AI-Assisted Coding**
+**B.Sc. AI & ML Student · Generative AI, LLM Orchestration & Agentic Engineering**
 
 [![GitHub](https://img.shields.io/badge/GitHub-HasanQureshi25-181717?style=flat-square&logo=github)](https://github.com/HasanQureshi25)
 
@@ -12,11 +12,11 @@
 
 ### About Me
 
-I'm a B.Sc. AI & ML student at **Thakur College of Science and Commerce** exploring **Generative AI**, large language models, NLP, and modern **AI-assisted development workflows**. I build projects with **LangChain** and leverage **Claude Code**, AI agents, and structured prompt engineering to design, ship, and iterate faster.
+I'm a B.Sc. AI & ML student at **Thakur College of Science and Commerce** exploring **Generative AI**, large language models, NLP, and **agentic engineering**. I build LLM pipelines with the **LangChain framework** and leverage **Claude Code**, autonomous coding agents, and structured prompt & context engineering to architect and ship software faster.
 
 - 🔭 **Final-Year Project:** [**FluentAI**](https://fluentai-ougt.onrender.com/#dashboard) ([Live Demo](https://fluentai-ougt.onrender.com/#dashboard)) — an AI-powered communication & public speaking coaching platform featuring speech transcription, NLP metrics, AI feedback, counterarguments, and progress analytics
-- 🌱 **Currently Learning:** LangChain (models, embeddings, prompt engineering), multi-provider LLM integrations, and agentic AI coding workflows
-- 🛠️ **Core Focus:** Python, Generative AI, Prompt Engineering, Claude Code & AI-Assisted Coding (Agents & Prompts)
+- 🌱 **Currently Learning:** LangChain framework (models, embeddings, prompt architectures), multi-provider LLM orchestration, and agentic engineering workflows
+- 🛠️ **Core Focus:** Python, Generative AI, LLM Orchestration (LangChain), Prompt & Context Engineering, Agentic Engineering (Claude Code & Autonomous Workflows)
 
 ---
 
@@ -30,11 +30,12 @@ I'm a B.Sc. AI & ML student at **Thakur College of Science and Commerce** explor
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Generative AI, LLMs & AI-Assisted Coding**
+**Generative AI, LLM Orchestration & Agentic Engineering**
 
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-6F42C1?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI%20Agents%20%26%20Prompts-1F2937?style=flat-square)
+![Agentic Engineering](https://img.shields.io/badge/Agentic%20Engineering-1F2937?style=flat-square)
+![Context Engineering](https://img.shields.io/badge/Prompt%20%26%20Context%20Engineering-0F766E?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
