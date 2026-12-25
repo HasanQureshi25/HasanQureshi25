@@ -12,11 +12,11 @@
 
 ### About Me
 
-I'm a B.Sc. AI & ML student at **Thakur College of Science and Commerce** exploring **Generative AI**, large language models, NLP, and **agentic engineering**. I build LLM pipelines with the **LangChain framework** and leverage **Claude Code**, autonomous coding agents, and structured prompt & context engineering to architect and ship software faster.
+I'm a B.Sc. AI & ML student at **Thakur College of Science and Commerce** exploring **Generative AI**, large language models, **API integration**, and **agentic engineering**. I work across proprietary and **open-source LLMs** — from cloud inference APIs to local model deployment with **Ollama** — orchestrating pipelines with the **LangChain framework** while leveraging **Claude Code**, autonomous coding agents, and structured prompt & context engineering to ship software faster.
 
 - 🔭 **Final-Year Project:** [**FluentAI**](https://fluentai-ougt.onrender.com/#dashboard) ([Live Demo](https://fluentai-ougt.onrender.com/#dashboard)) — an AI-powered communication & public speaking coaching platform featuring speech transcription, NLP metrics, AI feedback, counterarguments, and progress analytics
-- 🌱 **Currently Learning:** LangChain framework (models, embeddings, prompt architectures), multi-provider LLM orchestration, and agentic engineering workflows
-- 🛠️ **Core Focus:** Python, Generative AI, LLM Orchestration (LangChain), Prompt & Context Engineering, Agentic Engineering (Claude Code & Autonomous Workflows)
+- 🌱 **Currently Learning:** LangChain framework (models, embeddings, prompt architectures), multi-provider LLM & API integration, local/open-source model inference (Ollama), and agentic engineering workflows
+- 🛠️ **Core Focus:** Python, Generative AI, LLM Orchestration (LangChain), API Integration, Local & Open-Source LLM Inference (Ollama & Hugging Face), Prompt & Context Engineering, Agentic Engineering (Claude Code & Autonomous Workflows)
 
 ---
 
@@ -40,6 +40,9 @@ I'm a B.Sc. AI & ML student at **Thakur College of Science and Commerce** explor
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Open-Source LLMs](https://img.shields.io/badge/Open--Source%20LLMs-334155?style=flat-square)
+![REST APIs](https://img.shields.io/badge/API%20Integration-2563EB?style=flat-square)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
